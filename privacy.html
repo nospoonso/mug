@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#050505">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" href="favicon.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="manifest" href="site.webmanifest">
+<meta name="description" content="MUG privacy.">
+<meta name="robots" content="noindex,nofollow">
+<title>privacy · MUG</title>
+<style>
+@font-face{font-family:MUGSY;src:url(fonts/MUGSY-Regular.woff2) format("woff2");font-weight:300 500;font-display:swap}
+@font-face{font-family:MUGSY;src:url(fonts/MUGSY-SemiBold.woff2) format("woff2");font-weight:600;font-display:swap}
+@font-face{font-family:MUGSY;src:url(fonts/MUGSY-Bold.woff2) format("woff2");font-weight:700 900;font-display:swap}
+@font-face{font-family:MUGFONT;src:url(fonts/MUG-Regular.woff2) format("woff2");font-display:swap}
+*{box-sizing:border-box}
+html{background:#050505}
+body{margin:0;background:#050505;color:#D6D6D1;font-family:MUGSY,system-ui,-apple-system,sans-serif;font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased}
+a{color:#37FE77;text-decoration:none;-webkit-tap-highlight-color:transparent}
+a:focus{outline:none}a:focus-visible{outline:2px solid #C6FFDA;outline-offset:4px;border-radius:6px}
+main a{text-decoration:underline;text-decoration-color:rgba(55,254,119,.35);text-underline-offset:3px;text-decoration-thickness:1px}
+main a:hover{color:#C6FFDA;text-decoration-color:#C6FFDA}
+header{display:flex;justify-content:space-between;align-items:center;max-width:760px;margin:0 auto;padding:28px 22px}
+.logo,.logo:hover{display:block;line-height:0;text-decoration:none}.logo img{display:block;height:32px;width:auto}
+nav{display:flex;gap:20px}nav a,nav a:hover,nav a:active,nav a:visited{color:#8E8E89;font-weight:700;font-size:16px;text-decoration:none}
+nav a[aria-current],nav a[aria-current]:hover{color:#F4F4EF}
+main{max-width:760px;margin:0 auto;padding:24px 22px 80px}
+h1{margin:0;color:#F4F4EF;font-size:56px;line-height:1;font-weight:900;letter-spacing:-.04em}
+.meta{margin:14px 0 0;color:#8E8E89;font-size:15px}
+.draft{margin:28px 0 8px;padding:16px 18px;border-radius:18px;border:1px solid #3A3B41;background:#131315;color:#F4F4EF;font-size:15px}
+.tldr{margin:28px 0 0;padding:22px 24px;border-radius:22px;background:#131315;border:1px solid #222226}
+.tldr p{margin:0 0 10px;color:#F4F4EF;font-weight:700}
+.tldr ul{margin:0;padding-left:20px}
+h2{margin:48px 0 10px;color:#F4F4EF;font-size:26px;line-height:1.2;font-weight:900;letter-spacing:-.02em}
+h3{margin:24px 0 6px;color:#F4F4EF;font-size:18px;font-weight:800}
+p,li{color:#C9C9C4}
+ul{padding-left:22px}
+li{margin:6px 0}
+strong{color:#F4F4EF}
+footer a,footer a:hover,footer a:visited{color:#8E8E89;text-decoration:none}
+footer{max-width:760px;margin:0 auto;padding:28px 22px 48px;display:flex;flex-wrap:wrap;gap:6px 18px;color:#8E8E89;font-size:13px}
+@media (max-width:600px){h1{font-size:42px}body{font-size:16px}}
+</style>
+</head>
+<body>
+<header><a href="/" class="logo" aria-label="MUG home"><img src="mug-green.svg" alt="MUG" width="96" height="36"></a><nav><a href="terms.html">terms</a><a href="privacy.html" aria-current="page">privacy</a></nav></header>
+<main>
+
+<h1>privacy</h1>
+<p class="meta">Effective [date] · Last updated [date]</p>
+<div class="draft"><strong>Draft.</strong> This is a working draft, not legal advice. Every part in [brackets] needs filling in, and the whole page needs review by a lawyer before MUG launches.</div>
+
+<div class="tldr">
+<p>The short version</p>
+<ul>
+<li>Your face is used to rate you and keep MUG safe. Nothing else.</li>
+<li>We never sell your data, never use your face for ads, and MUG has no ads.</li>
+<li>Strangers only see your mug if you switch on the lineup.</li>
+<li>Delete your mug or your whole account anytime in the app, and the data goes with it.</li>
+</ul>
+</div>
+
+<h2>1. Who we are</h2>
+<p>NoSpoon Inc. ("we", "us"), a British Columbia company, runs MUG. We are responsible for the personal information described here. Our privacy contact is [name or role] at <a href="mailto:privacy@mug.wtf">privacy@mug.wtf</a>.</p>
+
+<h2>2. What we collect</h2>
+<h3>You give us</h3>
+<ul>
+<li><strong>Account:</strong> your email, or the email Apple shares (this can be a private relay address), your handle and your date of birth (to confirm you're 18+).</li>
+<li><strong>Title set:</strong> whether you chose "him" or "her" titles.</li>
+<li><strong>Photos:</strong> the front and side photos you take in the app.</li>
+<li><strong>Activity:</strong> the asks you post, the ratings you give and receive, your GIGAMUG chat messages, your plan progress, and reports or blocks you make.</li>
+<li><strong>Support:</strong> anything you send us when you contact us.</li>
+</ul>
+<h3>Created by MUG</h3>
+<ul>
+<li><strong>Face analysis:</strong> the results GIGAMUG generates from your photos, such as your title, scores, potential and feature notes. To produce these, our systems measure features of your face. See section 4.</li>
+<li><strong>Subscription status:</strong> whether you have MAXX, and when it renews, as reported by Apple. We never receive your card details.</li>
+</ul>
+<h3>Collected automatically</h3>
+<ul>
+<li>Device type, OS version, app version, crash logs, approximate country, and how you use the app, used to run, fix and improve MUG. [List the analytics provider, or none.]</li>
+</ul>
+<p>We don't collect your contacts, precise location, photo library (only photos taken in the app's camera) or anything for advertising tracking.</p>
+
+<h2>3. How we use it</h2>
+<ul>
+<li>to create your account, confirm you're 18+ and keep you signed in;</li>
+<li>to generate your verdict, score, plan and GIGAMUG replies;</li>
+<li>to show your mug to the people you choose: your link, and the lineup if you switch it on;</li>
+<li>to show you ratings, hints and, with MAXX, who rated you;</li>
+<li>to moderate content, prevent abuse, and detect photos of minors or of other people;</li>
+<li>to process MAXX through Apple;</li>
+<li>to send notifications you've turned on (only about real activity);</li>
+<li>to fix bugs and improve MUG;</li>
+<li>to meet legal obligations.</li>
+</ul>
+<p>We do not sell your personal information, we do not use it for advertising, and we do not share it with data brokers.</p>
+
+<h2>4. Your face</h2>
+<p>Your photos, and the face measurements made from them, can count as biometric information under some laws. We treat them with extra care.</p>
+<ul>
+<li><strong>Consent:</strong> we only analyse your face after you agree in the app, before you take your first photo.</li>
+<li><strong>Purpose:</strong> we use your face only to rate you, show your mug where you choose, and moderate content. We don't use it to identify you, to recognise you in other photos, for advertising, or to build a face database.</li>
+<li><strong>No selling:</strong> we never sell, lease, trade or otherwise profit from your face data.</li>
+<li><strong>AI providers:</strong> your photos are processed by [AI provider] and [moderation provider] on our behalf. They may only use them to provide the service to us, not to train their own models. [Confirm in each provider's contract.]</li>
+<li><strong>Retention:</strong> when you delete a mug, its photos and face analysis are deleted from our systems within [30] days. When you delete your account, all of them are. If you don't use MUG for [3 years], we delete them anyway. Backups clear on a rolling basis within [X] days.</li>
+<li><strong>Safety exception:</strong> if a photo is reported or breaks our rules (for example, it may show a minor), we may keep it and related records for as long as needed to investigate, protect people, or meet legal reporting duties.</li>
+</ul>
+
+<h2>5. Who sees what</h2>
+<ul>
+<li><strong>Your link:</strong> anyone you share mug.wtf/@you with can see that mug and rate it.</li>
+<li><strong>The lineup:</strong> only if you switch it on. Other 18+ MUG users see your mug and your ask, but not your handle.</li>
+<li><strong>Your title:</strong> private unless you share it.</li>
+<li><strong>Your ratings of others:</strong> the person you rate sees your pick. With MAXX, they can also see your handle.</li>
+<li><strong>Your profile:</strong> your handle, and anything you choose to show.</li>
+</ul>
+
+<h2>6. Who we share it with</h2>
+<ul>
+<li><strong>Service providers</strong> who run MUG for us, under contract and only for that purpose: cloud hosting and database [provider], AI analysis [provider], content moderation [provider], subscription management [RevenueCat or Apple], crash reporting [provider], email [provider].</li>
+<li><strong>Apple,</strong> for sign-in and payments, under Apple's own privacy policy.</li>
+<li><strong>The law,</strong> when we're legally required to, or to protect someone's safety, including reporting child sexual abuse material to the authorities where the law requires it.</li>
+<li><strong>A buyer,</strong> if NoSpoon Inc. or MUG is sold or merged, under the same protections. We'll tell you before that happens.</li>
+</ul>
+
+<h2>7. Where your data is stored</h2>
+<p>MUG's data is stored in [country or region]. Our providers may process it in other countries, including the United States. When that happens, we use contracts and safeguards to protect it, but it may be accessible to authorities in those countries under their laws.</p>
+
+<h2>8. How long we keep it</h2>
+<ul>
+<li>Photos and face analysis: see section 4.</li>
+<li>Account info and activity: until you delete your account, then deleted within [30] days.</li>
+<li>Ratings you gave others: anonymised or deleted when you delete your account.</li>
+<li>Records we must keep by law (such as tax records), or for safety investigations: only as long as required.</li>
+</ul>
+
+<h2>9. Your choices and rights</h2>
+<ul>
+<li><strong>In the app:</strong> switch the lineup on or off, delete any mug, block or report anyone, turn notifications on or off, and delete your account in Settings.</li>
+<li><strong>Access and correction:</strong> ask us for a copy of your information or to correct it.</li>
+<li><strong>Withdraw consent:</strong> you can withdraw consent to face analysis at any time by deleting your mugs or account. MUG can't rate you without it.</li>
+<li><strong>Depending on where you live</strong> (for example, Canada, the EU/UK, California, or other US states), you may have further rights, such as deletion, portability, or to object or complain to a regulator. We honour these for everyone, wherever they live.</li>
+</ul>
+<p>Email <a href="mailto:privacy@mug.wtf">privacy@mug.wtf</a> to use any right. We reply within [30] days. You can also complain to the Office of the Privacy Commissioner of Canada or the Office of the Information and Privacy Commissioner for British Columbia.</p>
+
+<h2>10. 18+ only</h2>
+<p>MUG is not for anyone under 18, and we don't knowingly collect information from them. If we learn a user is under 18, we delete the account and its data, apart from anything we must keep for safety or legal reasons. If you think a minor is on MUG, report it in the app or email <a href="mailto:privacy@mug.wtf">privacy@mug.wtf</a>.</p>
+
+<h2>11. Security</h2>
+<p>We protect your data with encryption in transit and at rest, access controls, and limits on who at MUG can see it. No system is perfect; if a breach puts you at risk, we'll tell you and the authorities as the law requires.</p>
+
+<h2>12. Changes</h2>
+<p>If we change this policy in a significant way, we'll tell you in the app before it takes effect. The date at the top shows the latest version.</p>
+
+<h2>13. Contact</h2>
+<p><a href="mailto:privacy@mug.wtf">privacy@mug.wtf</a><br>NoSpoon Inc., [registered address], British Columbia, Canada.</p>
+
+</main>
+<footer><span>18+</span><a href="mailto:support@mug.wtf">support</a><span>© NoSpoon Inc.</span></footer>
+</body>
+</html>
